@@ -486,7 +486,7 @@ public class DynamicHttpSampler implements AutoCloseable {
         }
 
         closed = true;
-        requests.clear();
+        clear();
 
         try {
             if (httpClient != null) {
